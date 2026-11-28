@@ -5,40 +5,40 @@ import SiteHeader from "@/components/site-header";
 export const metadata: Metadata = {
   title: "Pricing | Speak Fluidly",
   description:
-    "English coaching at $85 per session (not per person), with discounted packages available. Free 20-minute intro call.",
+    "English coaching at $35 per session (not per person), with discounted packages available. Free 20-minute intro call.",
   openGraph: {
     title: "Pricing | Speak Fluidly",
-    description: "One-to-one English coaching from $85/session.",
+    description: "One-to-one English coaching from $35/session.",
   },
 };
 
 const packages = [
   {
     name: "Single session",
-    price: "$85",
+    price: "$35",
     unit: "per 50-minute session",
     description: "Try it out, or book flexibly as you go.",
     features: ["50 minutes, on your own or with others", "Focused on your real goals", "Book as you go"],
   },
   {
     name: "5-session package",
-    price: "$400",
-    unit: "$80 per session",
+    price: "$160",
+    unit: "$32 per session",
     description: "A short block to build momentum.",
     features: ["Everything in Single session", "Personalised focus areas", "Priority scheduling"],
   },
   {
     name: "10-session package",
-    price: "$750",
-    unit: "$75 per session",
+    price: "$300",
+    unit: "$30 per session",
     description: "The standard path to real, noticeable progress.",
     features: ["Everything in 5-session", "Progress check-ins", "Message access between sessions"],
     highlighted: true,
   },
   {
     name: "20-session package",
-    price: "$1,300",
-    unit: "$65 per session",
+    price: "$540",
+    unit: "$27 per session",
     description: "For sustained, serious improvement over time.",
     features: ["Everything in 10-session", "Flexible rescheduling", "Best value per session"],
   },

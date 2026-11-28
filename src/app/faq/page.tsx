@@ -69,7 +69,7 @@ const GROUPS: { title: string; items: QA[] }[] = [
       },
       {
         q: "How much does English coaching cost?",
-        a: "$85 per 50-minute session, or less per session with a package: $80 each for 5, $75 each for 10, and $65 each for 20 sessions. The price is per session, not per person.",
+        a: "$35 per 50-minute session, or less per session with a package: $32 each for 5, $30 each for 10, and $27 each for 20 sessions. The price is per session, not per person.",
       },
       {
         q: "Can I bring a friend, partner or colleague?",
