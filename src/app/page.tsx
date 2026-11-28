@@ -288,6 +288,7 @@ function HomePageContent({
               Pricing
             </Link>
             <Link href="/faq" className="hover:text-coral">FAQ</Link>
+            <Link href="/free-class" className="hover:text-coral">Free class</Link>
             <Link href="/about" className="hover:text-coral">
               About
             </Link>

@@ -77,7 +77,12 @@ export default function PricingPage() {
           </p>
         </div>
 
-        <div className="mt-8 grid gap-6 md:grid-cols-4">
+        <a href="/free-class" className="mt-4 block max-w-2xl rounded-xl border border-line bg-mist px-5 py-4 text-sm text-ink/80 hover:border-coral">
+        <span className="font-mono text-xs uppercase tracking-wide text-coral">Free class</span>
+        <span className="ml-2">Share Speak Fluidly with a friend and get a free 50-minute class →</span>
+      </a>
+
+      <div className="mt-8 grid gap-6 md:grid-cols-4">
           {packages.map((pkg) =>
             pkg.highlighted ? (
               <div key={pkg.name} className="rounded-2xl border border-line bg-coral/10 p-6 shadow-sm">

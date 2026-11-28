@@ -5,3 +5,6 @@ node_modules
 *.db-journal
 .DS_Store
 next-env.d.ts
+
+# one-off tip scheduling scripts
+prisma/*add-tips*.ts
