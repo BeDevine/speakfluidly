@@ -118,6 +118,31 @@ function HomePageContent({
         </div>
       </section>
 
+      {/* Why learn with me directly */}
+      <section className="border-t border-line">
+        <div className="mx-auto max-w-6xl px-6 py-16 md:py-20">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-teal">Why learn directly with me</p>
+          <h2 className="mt-3 font-display text-2xl text-ink md:text-3xl">A real teacher, not a tutor marketplace</h2>
+          <p className="mt-3 max-w-2xl text-ink/65">Big tutoring apps are convenient, but you pay for the platform as well as the lessons. Learning with me directly is simpler, more personal and better value.</p>
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              { title: "The same teacher, every time", copy: "You learn with me from the first class to the last. I get to know your goals, your habits and what helps you most." },
+              { title: "Your money goes to your lessons", copy: "No app taking a cut of every class. That's how a qualified, experienced teacher can offer lessons at this price." },
+              { title: "Qualified and experienced", copy: "A PGCE-qualified native speaker with 17 years of teaching in eight countries and thousands of students." },
+              { title: "Bring a friend for free", copy: "You pay per session, not per person, so learn with a partner, friend or colleague at no extra cost." },
+              { title: "Try it for free", copy: "A free 20-minute intro call, plus a free class when you share Speak Fluidly with a friend." },
+              { title: "Talk to me directly", copy: "No support tickets or middlemen. Message me with questions, and reschedule with 24 hours' notice." },
+            ].map((item) => (
+              <div key={item.title} className="rounded-2xl border border-line bg-white p-6">
+                <span className="text-teal">✓</span>
+                <h3 className="mt-2 font-display text-lg text-ink">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-ink/65">{item.copy}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Who this is for */}
       <section className="border-t border-line bg-mist">
         <div className="mx-auto max-w-6xl px-6 py-16 md:py-20">
