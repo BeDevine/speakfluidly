@@ -320,6 +320,7 @@ function HomePageContent({
             </Link>
             <Link href="/faq" className="hover:text-coral">FAQ</Link>
             <Link href="/free-class" className="hover:text-coral">Free class</Link>
+            <Link href="/hotels" className="hover:text-coral">For hotels</Link>
             <Link href="/about" className="hover:text-coral">
               About
             </Link>
